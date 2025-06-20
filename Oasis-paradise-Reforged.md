@@ -1,2 +1,2 @@
-Welcome to the Oasis-Security Wikipedia l:
+Welcome to the Oasis-Security Wikipedia 
 
