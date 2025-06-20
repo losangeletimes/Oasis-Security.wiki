@@ -1,5 +1,3 @@
-Welcome to the Oasis-Security wiki!
-
 <!DOCTYPE html>
 <html>
 <head>
