@@ -1,5 +1,7 @@
 Welcome to the Oasis-Security wiki!
 
+AskQst a question about computer science if answers correct then else echo congratulations That's Correct if answers false no then else echo Sorry Incorrect then the prompt print function features are a variable 
+
 `<form>
   <label for="userQuestion">Ask your question:</label>
   <input type="text" id="userQuestion" name="userQuestion">
