@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+`<!DOCTYPE html>
 <html>
 <head>
   <title>AskQst - Oasis Security</title>
@@ -19,4 +19,6 @@
     <h3>{{ response }}</h3>
   {% endif %}
 </body>
-</html>
+</html>`
+![googleCloudColoredLogo](https://github.com/user-attachments/assets/377e1254-6170-4b48-a135-1e1a3867f041)
+![Gemini(1)](https://github.com/user-attachments/assets/e989dfcb-e060-4d02-a984-a2e37a39f283)
